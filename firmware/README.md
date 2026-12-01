@@ -8,6 +8,14 @@ The pin assignments used in this test are GPIO 18 for the LED and GPIO 19 for th
 
 Before uploading, replace `CHANGE_ME_BEFORE_UPLOAD` with a private password locally. Do not commit that password back to this repository.
 
+## Local Wi-Fi configuration
+
+The Wi-Fi sketches that previously contained local network or access-point values now read them from `secrets.h` in the same sketch folder. Each affected folder has a `secrets.example.h` with fake values. Copy that example to `secrets.h` and replace every placeholder before compiling on a new machine. The local `secrets.h` files are ignored by Git; never stage them.
+
+The affected folders are `esp32_led_buzzer_test/`, `Arduino test board/`, and `OLED+Buzzers+LED, testing/OLED+Buzz+LED tet/OBL test/`. A missing `secrets.h` stops compilation without printing any credential. Existing sketches may still have unrelated syntax or board setup issues.
+
+The former local Wi-Fi password and device access-point passwords should be changed on the router or device before using these sketches again. Removing values from source does not invalidate passwords that were already saved in Git history or local copies.
+
 ## Upload notes
 
 1. Open the sketch in Arduino IDE with an ESP32-compatible board selected.

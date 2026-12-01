@@ -1,0 +1,55 @@
+void handleApiStatus() {
+      String json = "{";
+      json += "\"status\":\"" + String(statusName(currentStatus)) + "\",";
+      json += "\"mode\":\"" + String(currentMode == MODE_HOME ? "HOME" : "MESSAGE") + "\",";
+      json += "\"message\":\"" + jsonEscape(customMessage) + "\"";
+      json += "}";
+      server.send(200, "application/json", json);
+    }
+
+void handleParty() {
+      // Light + sound combo: a few synced LED flashes with a rising tune.
+        display.clearDisplay();
+          display.setTextColor(SSD1306_WHITE);
+            display.setTextSize(2);
+              display.setCursor(10, 25);
+                display.print(F("PARTY!"));
+                  display.display();
+
+                    for (int i = 0; i < 6; i++) {
+                            digitalWrite(LED_PIN, HIGH);
+                                tone(BUZZER_PIN, 1046 + (i * 120), 90);
+                                    delay(90);
+                                        digitalWrite(LED_PIN, LOW);
+                                            delay(60);
+                    }
+                      noTone(BUZZER_PIN);
+                        redirectHome();
+                }
+
+                void setupWebServer() {
+                      server.on("/", handleRoot);
+                        server.on("/led/on", handleLedOn);
+                          server.on("/led/off", handleLedOff);
+                            server.on("/buzzer/beep", handleBuzzBeep);
+                              server.on("/buzzer/alarm", handleBuzzAlarm);
+                                server.on("/status/idle", handleStatusIdle);
+                                  server.on("/status/active", handleStatusActive);
+                                    server.on("/status/busy", handleStatusBusy);
+                                      server.on("/status/away", handleStatusAway);
+                                        server.on("/party", handleParty);
+                                          server.on("/message", handleMessage);
+                                            server.on("/mode/home", handleModeHome);
+                                              server.on("/play/boot", handlePlayBoot);
+                                                server.on("/api/status", handleApiStatus);
+                                                  server.begin();
+                }
+
+                // The original 198-frame animation is now a one-shot boot video.
+                // It runs from setup(), so it plays again after every ESP reset/power-up.
+                void playBootAnimation() {
+                      static const uint8_t* const bootFrames[] = {
+                        
+                    }
+}"
+}

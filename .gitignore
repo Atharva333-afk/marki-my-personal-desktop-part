@@ -1,1 +1,32 @@
 .DS_Store
+
+# Local editor and assistant files
+**/.idea/
+.codex/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Local credentials and machine state
+**/secrets.h
+**/wifi_secrets.h
+**/.env
+**/.env.*
+!**/.env.example
+**/local.properties
+**/.idea/workspace.xml
+**/.idea/shelf/
+**/.idea/caches/
+**/.gradle/
+**/build/
+**/captures/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
