@@ -1,6 +1,6 @@
 # Marki, my personal desktop partner
 
-ok so this is Marki.
+this is Marki.
 
 Marki is basically this little desktop partner i have been trying to build out of ESP boards, tiny screens, wires, code, drawings, and honestly way more experiments than i expected when i first started lol.
 
