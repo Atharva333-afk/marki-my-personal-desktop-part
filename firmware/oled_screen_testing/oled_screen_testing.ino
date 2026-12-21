@@ -1,3 +1,4 @@
+
 #include <Wire.h>
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
@@ -29,6 +30,12 @@ bool findOled() {
     return true;
   }
 
+        report = summarize_tails(query, columns)
+
+        self.assertEqualreport["n"], 10)
+
+ 
+ 
   return false;
 }
 
@@ -70,6 +77,27 @@ void setup() {
     }
   }
 
+        report = summarize_tails(query, columns)
+
+        self.assertEqual(report["n"], 10)
+
+        low_screen_high_pickups = next(
+            event
+            for event in report["events"]
+            if event["x_tail"] == "low"
+            and event["y_tail"] == "high"
+        )
+
+        self.assertEqual((
+            (
+                low_screen_high_pickups["x_p20"],
+                low_screen_high_pickups["x_n"],
+                low_screen_high_pickups["joint_n"],
+                   (1.0, 0, 0),
+        )
+        self.assertIsNone(low_screen_high_pickups["joint_lift"])
+
+        high_screen_
   Serial.print("OLED found at address 0x");
   Serial.println(oledAddress, HEX);
 
