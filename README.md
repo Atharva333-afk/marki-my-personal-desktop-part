@@ -83,11 +83,29 @@ Mac companion  ◀────▶  Aty on a TV or another screen
 physical stuff like the clock attachment
 ```
 
+<<<<<<< Updated upstream
 that is the direction. it is not a diagram of everything already working right now.
+=======
+these are the older build videos so you can see the project happening over time:
+>>>>>>> Stashed changes
 
 ## where the project honestly stands right now
 
+<<<<<<< Updated upstream
 this is the part i care about being truthful with.
+=======
+## newer build logs
+
+the newer clips are where the project got a little less theoretical and a lot more annoying in the normal hardware-project way. there was wiring, a first LED test, an error message, and then the classic loop of changing code and checking wires again.
+
+- [wiring the buzzer and LED to D5 and D6, part 1](https://lapse.hackclub.com/timelapse/hvsxg6gp-3WR) shows the first wiring attempt. the error message interrupted the session, so i saved the progress and kept the setup as a build-log checkpoint.
+- [first LED test code writing session](https://lapse.hackclub.com/timelapse/IgunjRW6FQJi) shows the first Arduino IDE test for blinking the LED and checking that the setup was doing what i thought it was doing.
+- [too much debugging and problems connecting firmware and hardware](https://lapse.hackclub.com/timelapse/crfJcFE4N9NL) shows the less glamorous part where i kept switching between code edits and hardware fixes because apparently the wires wanted to have opinions too.
+
+the D5 and D6 wiring in the first clip is an earlier attempt. the small ESP32 test that is actually committed in this repo uses GPIO 18 for the LED and GPIO 19 for the buzzer. i am keeping that distinction visible instead of pretending every test was the same circuit.
+
+## how it all comes together
+>>>>>>> Stashed changes
 
 ### things i have actually seen work
 
@@ -109,7 +127,18 @@ this is the part i care about being truthful with.
 * the Aty visual archive shows much more developed dashboards, including local music versions, but the Fire TV source in this repo has not caught up to those screens
 * the clock CAD has a lot of digital verification, but none of that replaces printing and testing the mechanism on the actual clock
 
+<<<<<<< Updated upstream
 ### things that are still planned
+=======
+- the project has a clear hardware direction
+- the boards and displays have been physically tested
+- early wiring setups have been documented
+- a small ESP32 LED and buzzer controller has been uploaded and documented
+- the tested sketch and safe upload notes are in the repo, not trapped in one Arduino IDE tab
+- the older ESP8266 OLED dashboard draft is preserved with its password removed
+- the two board communication idea is being worked toward
+- build progress is saved in Lapse videos and photos
+>>>>>>> Stashed changes
 
 * communication between the two ESP boards
 * a final pin map for the full build
@@ -121,7 +150,18 @@ this is the part i care about being truthful with.
 * optional live weather, stock, calendar, and task data
 * a physical clock actuator bench build
 
+<<<<<<< Updated upstream
 as of December 1, 2026, Marki is still very much a prototype. some pieces work for real, but the whole thing is definitely not finished yet.
+=======
+- confirm the exact pin map for every board and display
+- finish reliable two way communication
+- decide the final local hub interface
+- clean up the wiring
+- make a better case or mounting system
+- test it for longer so random bugs show themselves
+- add the OLED and two-board firmware after the pin map is checked
+- test the ESP8266 OLED dashboard draft against the actual board and display
+>>>>>>> Stashed changes
 
 ## how the hardware build started
 
@@ -143,6 +183,7 @@ the original ESP8266 OLED idea used D1 and D2. the later ESP32 OLED test uses GP
 
 ### getting Arduino IDE to even understand the board
 
+<<<<<<< Updated upstream
 Arduino IDE did not have the ESP8266 board package when i started. i had to add the board package URL, install it through Boards Manager, and finally select `NodeMCU 1.0 (ESP12E Module)`.
 
 the code compiled, so for a second i thought i was basically done.
@@ -868,3 +909,8 @@ but it is real progress.
 the local controller worked. the buzzer beeped. the OLED displayed text. the face exists. the animation exists. Aty has a real direction. the clock attachments have real models and real verification notes.
 
 it is still becoming the thing i imagined, and honestly that is the whole point of keeping this repo.
+=======
+the uploaded ESP32 LED and buzzer test, plus safe upload notes, live in [firmware](firmware/README.md).
+
+the running list of build updates is in [the updates log](docs/updates.md).
+>>>>>>> Stashed changes

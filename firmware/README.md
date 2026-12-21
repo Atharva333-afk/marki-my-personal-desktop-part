@@ -1,12 +1,12 @@
-# Marki firmware
+# marki firmware
 
 ## ESP32 LED and buzzer test
 
-[`esp32_led_buzzer_test.ino`](esp32_led_buzzer_test/esp32_led_buzzer_test.ino) is the small hardware test that was uploaded to the ESP32. It starts a local access point, serves a simple controller page, and lets me switch the LED or trigger a short buzzer sound.
+[`esp32_led_buzzer_test.ino`](esp32_led_buzzer_test/esp32_led_buzzer_test.ino) is the small hardware test that was uploaded to the ESP32. it starts a local access point, serves a tiny controller page, and lets me switch the LED or trigger a short buzzer sound.
 
-The pin assignments used in this test are GPIO 18 for the LED and GPIO 19 for the buzzer. They are specific to this test build, not a confirmed map for the OLED or the eventual two-board setup.
+the pin assignments used in this test are GPIO 18 for the LED and GPIO 19 for the buzzer. they belong to this test build only. they are not a confirmed map for the OLED or the eventual two-board setup.
 
-Before uploading, replace `CHANGE_ME_BEFORE_UPLOAD` with a private password locally. Do not commit that password back to this repository.
+before uploading, replace `CHANGE_ME_BEFORE_UPLOAD` with a private password locally. do not commit that password back to this repository.
 
 ## Local Wi-Fi configuration
 
@@ -18,10 +18,22 @@ The former local Wi-Fi password and device access-point passwords should be chan
 
 ## Upload notes
 
-1. Open the sketch in Arduino IDE with an ESP32-compatible board selected.
-2. Confirm the actual LED and buzzer wiring before connecting power.
-3. Set a local access-point password in the sketch.
-4. Upload and open Serial Monitor at 115200 baud.
-5. Connect to the `Marki` network and open the IP address printed by the board.
+1. open the sketch in Arduino IDE with an ESP32-compatible board selected.
+2. confirm the actual LED and buzzer wiring before connecting power.
+3. set a local access-point password in the sketch.
+4. upload and open Serial Monitor at 115200 baud.
+5. connect to the `Marki` network and open the IP address printed by the board.
 
-The Arduino screenshots in [`../assets/arduino-screenshots/`](../assets/arduino-screenshots/) document the original compile and upload session. They are evidence of this small test, not proof that the final hardware design is complete.
+the Arduino screenshots in [`../assets/arduino-screenshots/`](../assets/arduino-screenshots/) document the original compile and upload session. they are evidence of this small test, not proof that the final hardware design is complete.
+
+the newer Lapse clips show the messy lead-up to this test:
+
+- [D5 and D6 wiring attempt](https://lapse.hackclub.com/timelapse/hvsxg6gp-3WR)
+- [first LED test code session](https://lapse.hackclub.com/timelapse/IgunjRW6FQJi)
+- [firmware and hardware debugging](https://lapse.hackclub.com/timelapse/crfJcFE4N9NL)
+
+## ESP8266 OLED dashboard draft
+
+[`DeskCompanion_ESP8266_Draft.ino`](esp8266_dashboard_draft/DeskCompanion_ESP8266_Draft.ino) is the older dashboard draft from the source archive. it includes an OLED clock, task view, focus timer, status screen, and a local phone control page.
+
+this file is published as a draft because the board model, OLED wiring, and final power setup still need to be checked. its access-point password is replaced with `CHANGE_ME_BEFORE_UPLOAD`, just like the ESP32 test. the code is useful history and a starting point, not a claim that the full desk companion is finished.

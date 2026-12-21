@@ -2,6 +2,8 @@
 
 this is my current wiring note for the breadboard setup in the photos. the photos are useful for seeing where things are sitting, but they cannot prove an exact pin number. i still need to check the board markings, module labels, and datasheets before calling the wiring final.
 
+the newer build logs include an earlier attempt using D5 and D6 for the buzzer and LED. the committed ESP32 LED and buzzer sketch uses GPIO 18 and GPIO 19 instead. those are separate checkpoints until the physical board labels and the code are confirmed together.
+
 ## where everything is
 
 | item | where it appears | what still needs checking |
@@ -37,9 +39,10 @@ the photo is not enough to prove a pin assignment. especially do not connect a 5
 
 ## file map
 
-- [`assets/README.md`](../assets/README.md) — the visual asset gallery.
-- [`assets/images/marki-workbench-wiring.jpg`](../assets/images/marki-workbench-wiring.jpg) — the workbench wiring photo.
-- [`assets/images/marki-board-and-oled.jpg`](../assets/images/marki-board-and-oled.jpg) — the controller and OLED breadboard photo.
-- [`assets/images/elegoo-starter-kit.webp`](../assets/images/elegoo-starter-kit.webp) — the component-kit reference image.
-- [`docs/pin-map.csv`](pin-map.csv) — where i am writing down checked connections.
-- [`docs/parts-and-next-steps.md`](parts-and-next-steps.md) — the parts list and the next things to figure out.
+- [`assets/README.md`](../assets/README.md) the visual asset gallery.
+- [`assets/images/marki-workbench-wiring.jpg`](../assets/images/marki-workbench-wiring.jpg) the workbench wiring photo.
+- [`assets/images/marki-board-and-oled.jpg`](../assets/images/marki-board-and-oled.jpg) the controller and OLED breadboard photo.
+- [`assets/images/elegoo-starter-kit.webp`](../assets/images/elegoo-starter-kit.webp) the component-kit reference image.
+- [`docs/pin-map.csv`](pin-map.csv) where i am writing down checked connections.
+- [`docs/parts-and-next-steps.md`](parts-and-next-steps.md) the parts list and the next things to figure out.
+- [`updates.md`](updates.md) the build log links and the current status.

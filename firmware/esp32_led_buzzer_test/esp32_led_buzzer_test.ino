@@ -2,12 +2,9 @@
 #include <WiFi.h>
 #include <WebServer.h>
 
-// Marki ESP32 LED and buzzer test.
-//
-// This is the tested first-control sketch from the physical build. It creates
-// a local Wi-Fi access point and serves three simple controls: LED on, LED off,
-// and a short buzzer test. It is deliberately separate from the OLED and
-// two-board work, which are still being mapped and verified.
+// marki ESP32 LED and buzzer test.
+// keep this separate from the OLED and two-board work until those pin maps are
+// checked against the physical boards.
 
 constexpr uint8_t LED_PIN = 18;
 constexpr uint8_t BUZZER_PIN = 19;
