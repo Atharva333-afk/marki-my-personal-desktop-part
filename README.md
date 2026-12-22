@@ -2,6 +2,8 @@
 
 this is Marki.
 
+test edit
+
 Marki is basically this little desktop partner i have been trying to build out of ESP boards, tiny screens, wires, code, drawings, and honestly way more experiments than i expected when i first started lol.
 
 the original idea was pretty simple. i wanted something small that could sit near my computer and show me useful stuff without making me open another app every five seconds. maybe it could show the time, my current task, a focus timer, a message, or just a little face when nothing else was happening.
