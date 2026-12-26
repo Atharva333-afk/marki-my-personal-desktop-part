@@ -1,0 +1,22 @@
+name: my_aty
+description: A local landscape macro pad based on the Aty dashboard mockup.
+publish_to: none
+version: 1.0.0+7
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.11.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/logo.png
+    - assets/dashboard/
